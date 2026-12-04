@@ -63,6 +63,8 @@
 | P78 | Warner Music Group | Spring Paid Intern — ETAP (Warner Music Group) | Ops | New York, NY | Hybrid, 20–25 hrs/wk | Tue 19 Jan 2027 → Fri 26 Mar 2027 | $17.00–$18.42/hr | 4 | 3 | Med | live | [posting](https://www.entertainmentcareers.net/warner-music-group/spring-paid-intern-emerging-talent-associate-warner-music-group/job/535611/) |
 | P79 | FreeFellow | Partnerships and Sales Intern | Sales | New York, NY | Hybrid (mostly remote, one in-person session/week) | Jan 2027 → May 2027 ⚠ | $22/hr | 1 | 4 | Med | conflict | [posting](https://freefellow.org/careers/partnerships-sales-intern) |
 | P81 | Seasons Music Group | Music Catalog Acquisition Marketing & Business Development Intern | BD | New York, NY | Hybrid (strong preference for NYC-area candidates) | Winter/Spring 2027 (dates TBD) → Confirm ≤ Mar 12 | Unpaid (academic credit) | 2 | 4 | High | live | [posting](https://www.musicbusinessworldwide.com/jobs/job/9028/) |
+| P82 | Live Nation | Spring Paid Intern — Booking | Ops | Austin, TX | In-person (not stated explicitly; physical duties imply on-site) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 3 | Med | unverified | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-booking/job/536956/) |
+| P83 | Live Nation | Spring Paid Intern — Promotions and Partnerships | Partnerships | Remote (US) | Remote, part-time (up to 40 hrs/wk) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 4 | Med | unverified | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-promotions-and-partnerships/job/536951/) |
 
 ## List 2 — Cold-email targets (Austin & NYC only)
 
