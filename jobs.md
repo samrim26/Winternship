@@ -60,6 +60,7 @@
 | P79 | FreeFellow | Partnerships and Sales Intern | Sales | New York, NY | Hybrid (mostly remote, one in-person session/week) | Jan 2027 → May 2027 ⚠ | $22/hr | 1 | 4 | Med | conflict | [posting](https://freefellow.org/careers/partnerships-sales-intern) |
 | P82 | Live Nation | Spring Paid Intern — Booking | Ops | Austin, TX | In-person (not stated explicitly; physical duties imply on-site) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 3 | Med | unverified | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-booking/job/536956/) |
 | P83 | Live Nation | Spring Paid Intern — Promotions and Partnerships | Partnerships | Remote (US) | Remote, part-time (up to 40 hrs/wk) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 4 | Med | live | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-promotions-and-partnerships/job/536951/) |
+| P84 | Get AI Perks | Sales Intern | Sales | Remote (US) | Remote | Rolling (no term stated) → Confirm ≤ Mar 12 (apply by Mar 1, 2027) | $20–25/hr | 2 | 4 | Med | unverified | [posting](https://www.getaiperks.com/en/jobs/sales-intern) |
 
 ## List 2 — Cold-email targets (Austin & NYC only)
 
