@@ -59,6 +59,7 @@
 | P82 | Live Nation | Spring Paid Intern — Booking | Ops | Austin, TX | In-person (not stated explicitly; physical duties imply on-site) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 3 | Med | unverified | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-booking/job/536956/) |
 | P83 | Live Nation | Spring Paid Intern — Promotions and Partnerships | Partnerships | Remote (US) | Remote, part-time (up to 40 hrs/wk) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 4 | Med | live | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-promotions-and-partnerships/job/536951/) |
 | P84 | Get AI Perks | Sales Intern | Sales | Remote (US) | Remote | Rolling (no term stated) → Confirm ≤ Mar 12 (apply by Mar 1, 2027) | $20–25/hr | 2 | 4 | Med | live | [posting](https://www.getaiperks.com/en/jobs/sales-intern) |
+| P85 | Hook | Content Licensing Intern | Partnerships | New York, NY | Hybrid | Rolling → Confirm ≤ Mar 12 | Unpaid (school credit) | 3 | 4 | High | live | [posting](https://jobs.ashbyhq.com/hookmusic/66339265-ef2f-4c67-976a-ba59e6a14484) |
 
 ## List 2 — Cold-email targets (Austin & NYC only)
 
