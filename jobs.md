@@ -3,6 +3,7 @@
 > Source of truth for `dashboard.html`. Edit the `Status` column by hand as you apply (`applied`, `interviewing`).
 > Rebuilt 2026-11-01 from scratch against the uploaded resume. All earlier rows were removed (they are still in git history).
 > Liveness check **2026-11-01** — C3 Presents Festival Ops & Sustainability (spring) found filled and dropped before publishing.
+> Sweep **2026-12-26** — added P86 House AI, P87 Daybreaker. No rows removed; P84 Get AI Perks flagged DEAD by the checker was a false positive (unrelated FAQ text), confirmed still live.
 
 **Window:** Mon 4 Jan – Fri 12 Mar 2027 · **Hard stop:** 1 Apr 2027 (Japan). `conflict` = real and realistic, but ends after Apr 1.
 
@@ -51,6 +52,8 @@
 | P83 | Live Nation | Spring Paid Intern — Promotions and Partnerships | Partnerships | Remote (US) | Remote, part-time (up to 40 hrs/wk) | Spring 2027 (no exact dates stated) → Confirm ≤ Mar 12 | Paid (rate unconfirmed) | 4 | 4 | Med | live | [posting](https://www.entertainmentcareers.net/livenation/spring-paid-intern-promotions-and-partnerships/job/536951/) |
 | P84 | Get AI Perks | Sales Intern | Sales | Remote (US) | Remote | Rolling (no term stated) → Confirm ≤ Mar 12 (apply by Mar 1, 2027) | $20–25/hr | 2 | 4 | Med | live | [posting](https://www.getaiperks.com/en/jobs/sales-intern) |
 | P85 | Hook | Content Licensing Intern | Partnerships | New York, NY | Hybrid | Rolling → Confirm ≤ Mar 12 | Unpaid (school credit) | 3 | 4 | High | live | [posting](https://jobs.ashbyhq.com/hookmusic/66339265-ef2f-4c67-976a-ba59e6a14484) |
+| P86 | House AI | Business Development Intern | BD | Remote (US) | Remote, 20 hrs/wk | Rolling (Jan 7, 2027 start) → Jun 4, 2027 ⚠ (rolling, flexible) | Unpaid | 2 | 4 | Med | conflict | [posting](https://wellfound.com/jobs/5147920-business-development-intern) |
+| P87 | Daybreaker | Partnerships Intern (Operations & Activation) | Partnerships | Brooklyn, NY | In-person, full-time | Unconfirmed → Confirm ≤ Mar 12 | $1,000/month stipend | 3 | 4 | Med | unverified | [posting](https://apply.workable.com/daybreaker/jobs/view/D52379845E.md) |
 
 ## List 2 — Cold-email targets (Austin & NYC only)
 
