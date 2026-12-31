@@ -4,6 +4,7 @@
 > Rebuilt 2026-11-01 from scratch against the uploaded resume. All earlier rows were removed (they are still in git history).
 > Liveness check **2026-11-01** — C3 Presents Festival Ops & Sustainability (spring) found filled and dropped before publishing.
 > Sweep **2026-12-26** — added P86 House AI, P87 Daybreaker. No rows removed; P84 Get AI Perks flagged DEAD by the checker was a false positive (unrelated FAQ text), confirmed still live.
+> Sweep **2026-12-31** — no rows added or removed. P84 flagged DEAD by the checker again; confirmed still a false positive (page says applications open until Mar 1, 2027). P17 (Four Hands) and P57 (Emerson) postings were pulled from Built In since you applied — status left as `applied` per the never-change rule, but the postings themselves are gone, so don't expect a reply based on an open req. Search for new roles came up empty: Guidepoint's Tokyo internship needs high-level Japanese fluency (out per PROFILE.md); FamFluence (Austin, influencer sales) and Zipline (Austin, commercial strategy) spring-2027 postings have both already been removed; Apollo.io has no internship req, only full-time BDR roles.
 
 **Window:** Mon 4 Jan – Fri 12 Mar 2027 · **Hard stop:** 1 Apr 2027 (Japan). `conflict` = real and realistic, but ends after Apr 1.
 
